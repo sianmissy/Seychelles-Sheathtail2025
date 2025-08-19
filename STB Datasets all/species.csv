@@ -1,0 +1,17 @@
+species,measurement,mean,sd
+c.seychellensis,min_freq,36.34,5.09
+c.seychellensis,max_freq,44.7,4.12
+c.seychellensis,peak_freq,43.68,3.94
+c.seychellensis,length,4.49,1.45
+c.afra,min_freq,31.63,1.5
+c.afra,max_freq,34,1.67
+c.afra,peak_freq,32.9,1.63
+c.afra,length,7.4,0.77
+t.mauritianus,min_freq,19.2,1.498
+t.mauritianus,max_freq,24.33,1.294
+t.mauritianus,peak_freq,22.7,2
+t.mauritianus,length,7.33,0.868
+s.flaviventris,min_freq,18.8,1.4
+s.flaviventris,max_freq,25.2,1.9
+s.flaviventris,peak_freq,19.6,1.2
+s.flaviventris,length,18.4,13.3
