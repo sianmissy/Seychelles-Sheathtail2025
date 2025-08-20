@@ -43,14 +43,20 @@ cat("Accuracy:", round(accuracy * 100, 2), "%\n")
 library(ggplot2)
 confusion_df <- as.data.frame(confusion)
 
-ggplot(confusion_df, aes(x = Actual, y = Predicted, fill = Freq)) +
+confusion_df$Actual <- factor(confusion_df$Actual, levels = rev(c("echolocation", "feeding buzz")))
+confusion_df$Predicted <- factor(confusion_df$Predicted, levels = c("echolocation", "feeding buzz"))
+
+
+ggplot(confusion_df, aes(x = Predicted, y = Actual, fill = Freq)) +
   geom_tile(color = "black") +
   geom_text(aes(label = Freq), size = 6, color = "white") +
   scale_fill_gradient(low = "skyblue", high = "navy") +
-  labs(title = "Confusion Matrix",
-       x = "Actual Call Type",
-       y = "Predicted Call Type",
-       fill = "Count") +
+  labs(
+    title = "Confusion Matrix",
+    x = "Predicted Call Type",
+    y = "Actual Call Type",
+    fill = "Count"
+  ) +
   theme_minimal(base_size = 14)
 
 #Testing and training the model 
